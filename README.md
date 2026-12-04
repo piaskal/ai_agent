@@ -55,7 +55,7 @@ Section: `OpenRouter`
 | `Provider` | `string` | no | `llmrouter` | Active provider. Supported values: `llmrouter`, `openrouter` |
 | `BaseUrl` | `string` | no | empty | Optional override for active provider base URL |
 | `OpenRouterBaseUrl` | `string` | no | `https://openrouter.ai/` | Default base URL when provider is `openrouter` |
-| `LlmRouterBaseUrl` | `string` | no | `https://llmrouter.gft.com/openai/v1/` | Default base URL when provider is `llmrouter` |
+| `LlmRouterBaseUrl` | `string` | no | `https://<llmrouter-host>/openai/v1/` | Default base URL when provider is `llmrouter` |
 | `ApiKey` | `string` | no* | empty | OpenRouter API key (required when provider is `openrouter`) |
 | `Model` | `string` | yes | `openai/gpt-4o-mini` | Primary chat model |
 | `ToolModel` | `string` | no | `openrouter/free` | Model used by tool calls such as OCR and image-description flows |
@@ -86,7 +86,7 @@ Section: `LlmRouter`
 
 | Key | Type | Required | Default | Notes |
 | --- | --- | --- | --- | --- |
-| `ApiKey` | `string` | yes | empty | API key used for calls to `https://llmrouter.gft.com/openai/v1/responses` |
+| `ApiKey` | `string` | yes | empty | API key used for calls to the llmrouter `/responses` endpoint |
 
 Environment variable mappings:
 
@@ -155,7 +155,7 @@ Example full configuration:
 	"OpenRouter": {
 		"Provider": "llmrouter",
 		"OpenRouterBaseUrl": "https://openrouter.ai/",
-		"LlmRouterBaseUrl": "https://llmrouter.gft.com/openai/v1/",
+		"LlmRouterBaseUrl": "https://<llmrouter-host>/openai/v1/",
 		"BaseUrl": "",
 		"ApiKey": "",
 		"Model": "openai/gpt-5-mini",
