@@ -12,7 +12,7 @@ public sealed class OpenRouterOptions
 
     public string OpenRouterBaseUrl { get; set; } = "https://openrouter.ai/";
 
-    public string LlmRouterBaseUrl { get; set; } = "https://llmrouter.gft.com/openai/v1/";
+    public string LlmRouterBaseUrl { get; set; } = string.Empty;
 
     public string ApiKey { get; set; } = string.Empty;
 
